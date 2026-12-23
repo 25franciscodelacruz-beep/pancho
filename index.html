@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestro Rincón</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="password-content screen" id="lockScreen">
+      <div class="heart" aria-hidden="true">♥</div>
+      <p class="eyebrow">Un rincón solo para nosotros</p>
+      <h1>Ingresa la clave secreta</h1>
+      <form id="passwordForm">
+        <label class="visually-hidden" for="codeInput">Contraseña</label>
+        <input type="password" id="codeInput" placeholder="Escribe la clave..." autocomplete="current-password" />
+        <button type="submit" class="primary-btn">Entrar</button>
+      </form>
+      <p class="error-msg" id="errorMsg" aria-live="polite"></p>
+    </section>
+
+    <section class="menu-screen screen hidden" id="menuScreen">
+      <p class="eyebrow">Bienvenida, mi amor</p>
+      <h1>¿Qué quieres visitar?</h1>
+      <p class="intro">Elige un rinconcito especial 💗</p>
+      <div class="menu-grid">
+        <button type="button" class="menu-card" data-screen="letterScreen"><span class="menu-icon">💌</span><span>Carta de amor</span></button>
+        <button type="button" class="menu-card" data-screen="notesScreen"><span class="menu-icon">📝</span><span>Recordatorios</span></button>
+        <button type="button" class="menu-card" data-screen="musicScreen"><span class="menu-icon">🎶</span><span>Canciones</span></button>
+        <button type="button" class="menu-card" data-screen="galleryScreen"><span class="menu-icon">🌷</span><span>Flores</span></button>
+      </div>
+    </section>
+
+    <section class="content-screen screen hidden" id="letterScreen">
+      <button type="button" class="back-btn">← Volver al menú</button>
+      <p class="eyebrow">Con todo mi cariño</p>
+      <h1>una Cartita para ti 💖</h1>
+      <article class="letter-card">
+        <p class="letter-pretitle">Mi persona favorita</p>
+        <button type="button" class="letter-header" id="toggleLetter" aria-expanded="false" aria-controls="letterBody">
+          <span class="letter-title">espero te guste</span>
+          <span class="letter-hint" id="letterHint">Toca para abrir</span>
+        </button>
+        <div class="letter-body" id="letterBody" hidden>
+          <p>amor mio, en este mensaje quiero recordarte lo mucho que te quiero, aunque se que las palabras no son suficientes. todos esos lindos momentos que pasamos juntos jamas se me olvidaran, eres el amor de mi vida 💗. me encanta todo de ti, amo que siempre cambies tu estado de animo tan repentinamente, amo como te vez con y sin tus lentes, amo cuando estas asutada y cuando estas llena de energia, amo tu lindo cuerpecito y quisiera tenerlo solo para mi, tu escencia es algo que quiero oler todos los dias, quisiera poder besarte todos los dias, tener un beso que nos dure por toda la eternidad y que jamas se termine, tu cara inocente es algo que me mantiene cuerdo en este mundo, la amo y quiero verla todos los dias. me encantas luna, me encanta cada pequeño detalle de ti, sobre todo cuando te emocionas por las pequeñas cosas. no quiero estar con nadie mas que no sea contigo 💞. TE AMO 💖</p>
+          <p class="letter-sign">Con cariño,<br />Tu femboy mayor 🤗</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="content-screen screen hidden" id="notesScreen">
+      <button type="button" class="back-btn">← Volver al menú</button>
+      <p class="eyebrow">Pequeñas cosas que no debes olvidar</p>
+      <h1>Recordatorios</h1>
+      <div class="list-item">no hay nadie mejor que tu <span>♡</span></div>
+      <div class="list-item">estoy siempre para ti <span>♡</span></div>
+      <div class="list-item">te amo mas que a nadie <span>♡</span></div>
+      <div class="list-item">te esperaria toda una vida<span>♡</span></div>
+    </section>
+
+    <section class="content-screen screen hidden" id="musicScreen">
+      <button type="button" class="back-btn">← Volver al menú</button>
+      <p class="eyebrow">Nuestra banda sonora</p>
+      <h1>Canciones que me recuerdan a ti</h1>
+      <div class="list-item song-item">
+        <div><strong>Me quedo</strong><span>Perro Callejero</span></div>
+        <audio controls preload="none"><source src="audio/me-quedo.mp3" type="audio/mpeg" />Tu navegador no soporta audio integrado.</audio>
+        <label class="audio-upload">Elige el archivo de audio<input class="audio-file" type="file" accept="audio/*" /></label>
+      </div>
+      <div class="list-item song-item">
+        <div><strong>Círculo de amor</strong><span>Gran Silencio</span></div>
+        <audio controls preload="none"><source src="audio/circulo-de-amor.mp3" type="audio/mpeg" />Tu navegador no soporta audio integrado.</audio>
+        <label class="audio-upload">Elige el archivo de audio<input class="audio-file" type="file" accept="audio/*" /></label>
+      </div>
+      <div class="list-item song-item">
+        <div><strong>Me enamoré</strong><span>Tristeza Urbana</span></div>
+        <audio controls preload="none"><source src="audio/me-enamore.mp3" type="audio/mpeg" />Tu navegador no soporta audio integrado.</audio>
+        <label class="audio-upload">Elige el archivo de audio<input class="audio-file" type="file" accept="audio/*" /></label>
+      </div>
+    </section>
+
+    <section class="content-screen screen hidden" id="galleryScreen">
+      <button type="button" class="back-btn">← Volver al menú</button>
+      <p class="eyebrow">Un ramo para ti</p>
+      <h1>Flores para mi amor</h1>
+      <div class="gallery-grid">
+        <img src="https://media.admagazine.com/photos/6511419d5e83245788937f4a/16:9/w_2560%2Cc_limit/tulipanes-cuidados-historia.jpg" alt="Tulipanes" />
+        <img src="https://media.admagazine.com/photos/65cfdc03cc5bf6d63c06d625/16:9/w_2560%2Cc_limit/como-plantar-tulipanes.jpg" alt="Cómo plantar tulipanes" />
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl0lv5pSdwP1IkwSTR9YmeFVSqs_LWQ3V9wME8n5qqiXZgEgPodaIv75YV&s=10" alt="Flores" />
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
